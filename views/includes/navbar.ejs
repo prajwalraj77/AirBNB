@@ -5,35 +5,39 @@
       aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
+
     <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav">
+
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="/">Home</a>
+        </li>
 
         <li class="nav-item">
-          <a class="nav-link" href="/listings">All listing</a>
+          <a class="nav-link" href="/listings">All Listing</a>
         </li>
       </ul>
-    </div>
 
-    <div class="collapse navbar-collapse ms-auto" id="navbarNav">
       <ul class="navbar-nav ms-auto">
-<li class="nav-item">
+        <li class="nav-item">
           <a class="nav-link" href="/listings/newlisting">Create new card</a>
         </li>
-        <% if(!currentUser){%>
+
+        <% if(!currentUser){ %>
           <li class="nav-item">
-            <a class="nav-link active" href="/login"><b>Login</b></a>
+            <a class="nav-link" href="/login"><b>Login</b></a>
           </li>
 
           <li class="nav-item">
             <a class="nav-link" href="/signup"><b>Signup</b></a>
           </li>
-          <% }%>
-            <% if(currentUser){ %>
-              <li class="nav-item">
-                <a class="nav-link" href="/logout"><b>Logout</b></a>
-              </li>
-              <% }%>
+          <% } else { %>
+            <li class="nav-item">
+              <a class="nav-link" href="/logout"><b>Logout</b></a>
+            </li>
+            <% } %>
       </ul>
+
     </div>
   </div>
 </nav>

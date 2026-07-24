@@ -97,3 +97,14 @@ a {
 
   border-radius: 15px;
 }
+
+@media (max-width: 768px) {
+  .navbar-collapse {
+    background-color: white;
+    padding: 1rem;
+  }
+
+  .navbar-nav {
+    margin-top: 0.5rem;
+  }
+}
