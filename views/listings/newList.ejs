@@ -1,0 +1,66 @@
+<% layout('/layouts/boilerplate') %>
+
+    <body>
+        <div class="row">
+            <form method="post" action="/listings/newlisting" class="needs-validation" novalidate
+                enctype="multipart/form-data">
+                <div class="col-lg-6 offset-lg-3">
+                    <h3>Create new list</h3>
+
+                    <div class="mb-3 ">
+                        <label for="title" class="form-label">Title</label>
+                        <input type="text" name="listing[title]" placeholder="Title here" class="form-control" required>
+                        <div class="valid-feedback">
+                            Looks good!
+                        </div>
+                        <div class="invalid-feedback">
+                            Please provide a valid title.
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="discription" class="form-label">Discription</label>
+                        <textarea type="text" name="listing[discription]" class="form-control" required></textarea>
+                    </div>
+
+
+                    <div class="mb-3">
+                        <label for="image url" class="form-label">Upload Image </label>
+                        <input type="file" name="listing[image][url]" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="image filename" class="form-label">Image filename</label>
+                        <input type="text" name="listing[image][filename]" class="form-control">
+                    </div>
+
+
+                    <div class="row">
+                        <div class="mb-3 col-lg-4 col-md-6 col-12">
+                            <label for="price" class="form-label">Price</label>
+                            <input type="number" name="listing[price]" class="form-control" required>
+                            <div class="invalid-feedback">
+                                Please provide a price.
+                            </div>
+                        </div>
+
+                        <div class="mb-3 col-lg-4 col-md-6 col-12">
+                            <label for="location" class="form-label">Location</label>
+                            <input type="text" name="listing[location]" class="form-control " required>
+                        </div>
+
+
+                        <div class="mb-3 col-lg-4 col-md-6 col-12">
+                            <label for="country" class="form-label">Country</label>
+                            <input type="text" name="listing[country]" class="form-control" required>
+                            <div class="invalid-feedback">
+                                Please provide a valid country.
+                            </div>
+                        </div>
+                    </div>
+                    <br>
+                    <button class="btn btn-dark col-12">Add</button>
+                </div>
+            </form>
+        </div>
+        <br>
+    </body>

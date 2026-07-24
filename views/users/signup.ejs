@@ -1,0 +1,43 @@
+<% layout('/layouts/boilerplate') %>
+
+    <body>
+        <div class="row">
+            <form action="/signup" method="POST" class="needs-validation" novalidate>
+                <div class="col-lg-6 offset-lg-3">
+                    <h3>Sign up on Fake AirBNB</h3>
+                    <div class="mb-3 ">
+                        <label for="username" class="form-label">User name</label>
+
+                        <input type="text" name="username" id="username" class="form-control" required>
+                    
+                        <div class="invalid-feedback">
+                            Please provide Username.
+                        </div>
+                    </div>
+
+                    <div class="mb-3 ">
+                        <label for="email" class="form-label">Email id</label>
+
+                        <input type="text" name="email" id="email" class="form-control" required>
+                       
+                        <div class="invalid-feedback">
+                            Please provide Email id .
+                        </div>
+                    </div>
+
+                    <div class="mb-3 ">
+                        <label for="password" class="form-label">Password</label>
+
+                        <input type="password" name="password" id="password" class="form-control" required>
+                       
+                
+                    </div>
+
+
+
+
+                </div>
+                <button class="btn btn-success col-1 offset-lg-3">Submit!</button>
+            </form>
+        </div>
+    </body>

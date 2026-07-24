@@ -1,0 +1,99 @@
+body {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  font-family: "Roboto Slab", serif !important;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  color: black !important;
+}
+
+/* Navbar */
+
+a {
+  color: black !important;
+}
+
+.navbar {
+  font-size: 1.2rem;
+  height: 5rem;
+}
+
+.fa-compass {
+  color: red;
+  font-size: 2rem;
+}
+
+/* Footer */
+.footer-container {
+  height: 8rem;
+  background-color: gainsboro;
+  font-size: 1.2rem;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-social,
+.footer-company,
+.footer-links {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 0.5rem;
+}
+
+.footer-links a,
+.footer-social i {
+  text-decoration: none;
+  margin-left: 0.5rem;
+}
+
+/* Card  */
+
+.card-link {
+  text-decoration: none;
+}
+
+.card-image {
+  width: 100%;
+  height: 12rem;
+  border-radius: 1rem !important;
+}
+
+.card {
+  transition: all 0.3s ease;
+  border: none !important;
+  border-radius: 1rem !important;
+}
+
+.card:hover {
+  cursor: pointer;
+
+  transform: translateY(-8px);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Show card  */
+
+.show-image {
+  width: 100%;
+  height: 15rem;
+
+  object-fit: cover;
+}
+
+#map {
+  height: 400px;
+
+  width: 100%;
+
+  border-radius: 15px;
+}
