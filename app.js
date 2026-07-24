@@ -3,7 +3,6 @@ if (process.env.NODE_ENV !="production"){
 require("dotenv").config()
 }
 
-
 const express = require("express")
 const app = express()
 const mongoose = require("mongoose")
@@ -65,6 +64,10 @@ const sessionOption = {
     }
 };
 
+store.on("error", (err) => {
+    console.log("Mongo Store Error:", err);
+});
+
 app.use(session(sessionOption));
 app.use(flash());
 
@@ -78,10 +81,11 @@ passport.serializeUser(User.serializeUser());
 passport.deserializeUser(User.deserializeUser());
 
 app.use((req, res, next) => {
+
     res.locals.success = req.flash("success");
     res.locals.error = req.flash("error");
     res.locals.currentUser = req.user;
-    
+
     next();
 });
 
